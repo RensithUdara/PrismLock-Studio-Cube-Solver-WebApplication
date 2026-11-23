@@ -68,7 +68,4 @@ tmp/
 temp/
 *.tmp
 *.temp
-.env
-.env.*
-.env.local
-.env.production
+config.bat
